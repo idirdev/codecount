@@ -18,5 +18,9 @@
   },
   "bin": {
     "codecount": "bin/cli.js"
+  },
+  "homepage": "https://github.com/idirdev/codecount",
+  "bugs": {
+    "url": "https://github.com/idirdev/codecount/issues"
   }
 }
